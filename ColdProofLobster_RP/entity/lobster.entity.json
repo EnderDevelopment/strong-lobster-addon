@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "enderdev:lobster",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/lobster"
+      },
+      "geometry": {
+        "default": "geometry.lobster"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}
